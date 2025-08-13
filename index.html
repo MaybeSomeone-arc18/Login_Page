@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Simple responsive login form with validation" />
+    <title>Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-labelledby="login-title">
+        <header class="card__header">
+          <h1 id="login-title">Welcome back</h1>
+          <p class="card__subtitle">Please sign in to continue</p>
+        </header>
+
+        <!-- Global form message area for status/warnings -->
+        <div id="formMessage" class="form-message" aria-live="polite"></div>
+
+        <form id="loginForm" novalidate>
+          <!-- Email -->
+          <div class="field">
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              inputmode="email"
+              autocomplete="username"
+              placeholder="you@example.com"
+              required
+              aria-describedby="emailError"
+            />
+            <p id="emailError" class="error" aria-live="polite"></p>
+          </div>
+
+          <!-- Password -->
+          <div class="field">
+            <label for="password">Password</label>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Enter your password"
+              required
+              minlength="8"
+              aria-describedby="passwordError"
+            />
+            <p id="passwordError" class="error" aria-live="polite"></p>
+          </div>
+
+          <!-- Show password toggle -->
+          <div class="field field--inline">
+            <label class="checkbox">
+              <input id="showPassword" type="checkbox" />
+              <span>Show password</span>
+            </label>
+          </div>
+
+          <button id="loginButton" type="submit" class="button">Log In</button>
+        </form>
+
+        <footer class="card__footer">
+          <p class="muted">Tip: Use a password of at least 8 characters.</p>
+        </footer>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+  </html>
+
+

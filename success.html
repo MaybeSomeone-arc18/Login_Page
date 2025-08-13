@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login Successful</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* Minimal tweaks for success page */
+      .success-emoji {
+        font-size: 2.25rem;
+      }
+      .actions {
+        margin-top: 18px;
+        display: flex;
+        gap: 10px;
+      }
+      .link-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 14px;
+        border-radius: 10px;
+        text-decoration: none;
+        background: #eef2ff;
+        color: #3730a3;
+        border: 1px solid #e0e7ff;
+      }
+      .link-button:hover {
+        background: #e0e7ff;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-labelledby="success-title">
+        <header class="card__header">
+          <div class="success-emoji" aria-hidden="true">✅</div>
+          <h1 id="success-title">You're signed in!</h1>
+          <p class="card__subtitle">Login completed successfully.</p>
+        </header>
+
+        <div id="successMessage" class="form-message form-message--success" aria-live="polite">
+          Redirecting in a moment…
+        </div>
+
+        <div class="actions">
+          <a class="link-button" href="index.html">Back to Login</a>
+        </div>
+      </section>
+    </main>
+    <script src="success.js" defer></script>
+  </body>
+  </html>
+
+
